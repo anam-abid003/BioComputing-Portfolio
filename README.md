@@ -1,12 +1,13 @@
 # BioComputing Portfolio: Bioinformatics Practice Projects
 
-- Independent projects documenting my transition from wet-lab biotechnology into bioinformatics: sequence analysis, protein characterization, structure visualization, and phylogenetics
+Independent projects documenting my transition from wet-lab biotechnology into bioinformatics: sequence analysis, protein characterization, structure visualization, and phylogenetics.
+
 ---
 
 ## 📄 Related Publication
 
 **Preprint (not peer-reviewed):** *AI/ML Applications in Blood Cancer (Leukemia) Diagnosis*
- Zenodo — DOI: [10.5281/zenodo.22299904](https://doi.org/10.5281/zenodo.22299904)
+Zenodo — DOI: [10.5281/zenodo.22299904](https://doi.org/10.5281/zenodo.22299904)
 
 ---
 
@@ -20,12 +21,17 @@ A simple Python tool that analyzes a DNA sequence and reports its base compositi
 - Calculates GC content (%)
 - Validates that the sequence contains only valid DNA bases, flagging unexpected characters
 
+### How to run
+```bash
+python dna-sequence-analyzer/dna_analyzer.py
+```
+
 ---
 
 ## 🧪 Project 2: Physicochemical Analysis of Human Insulin
 
-**Tool used:** Biopython (Bio.SeqUtils.ProtParam), same algorithm as ExPASy ProtParam
-**Source:** UniProtKB P01308 (INS_HUMAN, Homo sapiens; RefSeq NP_000198.1)
+**Tool used:** Biopython (`Bio.SeqUtils.ProtParam`), same algorithm as ExPASy ProtParam
+**Source:** UniProtKB P01308 (INS_HUMAN, *Homo sapiens*; RefSeq NP_000198.1)
 
 ### Key Results
 
@@ -39,19 +45,26 @@ A simple Python tool that analyzes a DNA sequence and reports its base compositi
 Human insulin is synthesized as a 110-aa preproinsulin and processed into a mature hormone made of a 21-aa A chain and a 30-aa B chain linked by disulfide bonds (UniProt P01308). The full-length precursor has a pI of 5.22 and a slightly positive GRAVY value, which is partly influenced by its hydrophobic signal peptide. Its instability index (40.33) lies right at the ProtParam threshold of 40, so it is borderline. The individual A and B chains have low instability indices (22.54 and 9.85). Because insulin is a small, disulfide-stabilised peptide hormone, these in-silico values are only a rough guide and do not predict its in vivo stability.
 
 ### Summary Statement
-*"Analyzed the physicochemical properties of human preproinsulin (UniProt P01308, 110 aa, 11.98 kDa) and its mature A and B chains using ExPASy ProtParam, and interpreted the results in the context of insulin's processing and disulfide-bonded structure."*
+*"Analyzed the physicochemical properties of human preproinsulin (UniProt P01308, 110 aa, 11.98 kDa) and its mature A and B chains using Biopython's ProtParam module, and interpreted the results in the context of insulin's processing and disulfide-bonded structure."*
+
+### How to run
+```bash
+pip install -r requirements.txt
+python protein-analysis/protparam_insulin.py
+```
 
 ---
 
 ## 🧫 Project 3: 3D Structure Visualization of Human Insulin
 
-**Tool used:** RCSB PDB Mol* (WebGL) 3D Viewer | **PDB ID:** 4EYD | **Organism:** Homo sapiens
+**Tool used:** RCSB PDB Mol* (WebGL) 3D Viewer | **PDB ID:** 4EYD | **Organism:** *Homo sapiens*
 
 ![Human Insulin 3D Structure](./insulin_3d_structure.jpg)
 
-*Figure: Cartoon representation of human insulin (PDB ID: 4EYD; X-ray, 1.47 Å), shown as the biological assembly in Mol\*.*
+*Figure: Cartoon representation of human insulin (PDB ID: 4EYD; X-ray, 1.47 Å) rendered in Mol\*.*
+
 ### Summary Statement
-*"Visualized the 3D structure of Human Insulin (PDB ID: 4EYD) using the RCSB PDB Mol* viewer, examining its hexameric assembly and chain organization."*
+*"Visualized the 3D structure of human insulin (PDB ID: 4EYD) using the RCSB PDB Mol\* viewer, examining its chain organization."*
 
 ---
 
@@ -78,9 +91,10 @@ This analysis is exploratory. The 5' regions of the four transcripts derive from
 
 ## 🛠 Technical Skills Demonstrated
 
-- **Programming:** Python (basic scripting: sequence validation, base counting, GC content)
-- **Web Tools:** ExPASy ProtParam, RCSB Mol*, Clustal Omega (EMBL-EBI)
+- **Programming:** Python (sequence validation, base counting, GC content), Biopython (protein property analysis)
+- **Web Tools:** RCSB Mol*, Clustal Omega (EMBL-EBI)
 - **Concepts:** Sequence analysis, physicochemical protein profiling, structure visualization, multiple sequence alignment
-- **Currently learning:** Biopython, differential expression analysis (PyDESeq2)
+- **Currently learning:** Differential expression analysis (PyDESeq2)
+
 ---
 *Developed independently by Anam Abid — BS Biotechnology, Virtual University of Pakistan.*
