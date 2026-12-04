@@ -1,13 +1,12 @@
-# BioComputing Portfolio: Computational Genomics & Data Pipelines
+# BioComputing Portfolio: Bioinformatics Practice Projects
 
-Welcome to my independent research repository. This space documents my transition from wet-lab biotechnology into **data-driven bioinformatics, structural biological simulations, and algorithmic scripting workflows**.
-
+- Independent projects documenting my transition from wet-lab biotechnology into bioinformatics: sequence analysis, protein characterization, structure visualization, and phylogenetics
 ---
 
 ## 📄 Related Publication
 
-**Review Article:** *AI/ML Applications in Blood Cancer (Leukemia) Diagnosis*
-Published as a preprint on Zenodo — DOI: [10.5281/zenodo.22299904](https://doi.org/10.5281/zenodo.22299904)
+**Preprint:** *AI/ML Applications in Blood Cancer (Leukemia) Diagnosis*
+ Zenodo — DOI: [10.5281/zenodo.22299904](https://doi.org/10.5281/zenodo.22299904)
 
 ---
 
@@ -73,18 +72,18 @@ The four BCR-ABL1 fusion variants showed substantial sequence divergence in thei
 *Figure: Phylogenetic tree of four BCR-ABL1 fusion variants, generated using Clustal Omega. AM491362.1 (e6a2) and HQ622706.1 (e8a2) cluster closely (short branch lengths), while AM886138.1 (e13a3) and AM491361.1 (e1a3) show greater divergence (longer branch lengths).*
 
 ### Interpretation
-The e6a2 and e8a2 variants are more closely related to each other than to the e1a3 and e13a3 variants, suggesting greater sequence similarity between breakpoints located nearer within the BCR gene. This pattern is consistent with the known clinical association between fusion type and disease subtype in BCR-ABL1-positive leukemias.
+This analysis is exploratory. The 5' regions of the four transcripts derive from different BCR exons and are not homologous, so the whole-transcript tree mainly reflects differences in sequence length and alignment gaps. No clinical conclusion is drawn. A conserved ABL1-derived 3' region was observed across all variants. A more rigorous analysis would align only this conserved ABL1 region.
 
 ### Summary Statement
-*"Performed multiple sequence alignment and phylogenetic analysis of four BCR-ABL1 fusion transcript variants (e1a3, e6a2, e8a2, e13a3) using Clustal Omega, identifying a conserved ABL1-derived region across all variants and clustering patterns consistent with known BCR breakpoint relationships in leukemia."*
+*"Performed an exploratory multiple sequence alignment and phylogenetic analysis of four BCR-ABL1 fusion transcript variants (e1a3, e6a2, e8a2, e13a3) using Clustal Omega, and identified a conserved ABL1-derived 3' region across all variants."*
 
 ---
 
 ## 🛠 Technical Skills Demonstrated
 
-- **Programming:** Python 3.x
-- **Libraries/Tools:** Biopython, Clustal Omega, ExPASy ProtParam, RCSB PDB Mol* Viewer
-- **Concepts:** Sequence analysis, GC content, physicochemical protein profiling, 3D structural visualization, multiple sequence alignment, phylogenetics
-
+- **Programming:** Python (basic scripting: sequence validation, base counting, GC content)
+- **Web Tools:** ExPASy ProtParam, RCSB Mol*, Clustal Omega (EMBL-EBI)
+- **Concepts:** Sequence analysis, physicochemical protein profiling, structure visualization, multiple sequence alignment
+- **Currently learning:** Biopython, differential expression analysis (PyDESeq2)
 ---
 *Developed independently by Anam Abid — BS Biotechnology, Virtual University of Pakistan.*
