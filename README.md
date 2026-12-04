@@ -63,9 +63,9 @@ Human insulin is synthesized as a 110-aa preproinsulin and processed into a matu
 **Sequences analyzed (NCBI Nucleotide):** HQ622706.1 (e8a2), AM886138.1 (e13a3), AM491362.1 (e6a2), AM491361.1 (e1a3) — all *Homo sapiens* BCR-ABL1 fusion transcripts associated with leukemia
 
 ### Alignment Findings
-The four BCR-ABL1 fusion variants showed substantial sequence divergence in their 5' regions, reflecting different BCR gene breakpoints (e1, e6, e8, e13). However, a conserved region was identified at the ABL1-derived 3' end of the transcripts, consistent with the shared ABL1 exon sequence retained across all fusion types and commonly targeted in BCR-ABL1 diagnostic assays.
+The four BCR-ABL1 fusion variants showed substantial sequence divergence in their 5' regions, reflecting different BCR gene breakpoints (e1, e6, e8, e13). However, a conserved region was identified at the ABL1-derived 3' end of the transcripts, consistent with the shared ABL1 exon sequence retained across all fusion types.
 
-![BCR-ABL1 Phylogenetic Tree](./bcr_abl1_phylogenetic_tree.jpg)
+![Exploratory tree (whole transcripts; see interpretation)."](./bcr_abl1_phylogenetic_tree.jpg)
 
 *Figure: Phylogenetic tree of four BCR-ABL1 fusion variants, generated using Clustal Omega. AM491362.1 (e6a2) and HQ622706.1 (e8a2) cluster closely (short branch lengths), while AM886138.1 (e13a3) and AM491361.1 (e1a3) show greater divergence (longer branch lengths).*
 
