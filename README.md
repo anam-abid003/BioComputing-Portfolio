@@ -5,7 +5,7 @@
 
 ## 📄 Related Publication
 
-**Preprint(not peer-reviewed):** *AI/ML Applications in Blood Cancer (Leukemia) Diagnosis*
+**Preprint (not peer-reviewed):** *AI/ML Applications in Blood Cancer (Leukemia) Diagnosis*
  Zenodo — DOI: [10.5281/zenodo.22299904](https://doi.org/10.5281/zenodo.22299904)
 
 ---
@@ -24,7 +24,7 @@ A simple Python tool that analyzes a DNA sequence and reports its base compositi
 
 ## 🧪 Project 2: Physicochemical Analysis of Human Insulin
 
-**Tool used:** ExPASy ProtParam
+**Tool used:** Biopython (Bio.SeqUtils.ProtParam), same algorithm as ExPASy ProtParam
 **Source:** UniProtKB P01308 (INS_HUMAN, Homo sapiens; RefSeq NP_000198.1)
 
 ### Key Results
@@ -49,8 +49,7 @@ Human insulin is synthesized as a 110-aa preproinsulin and processed into a matu
 
 ![Human Insulin 3D Structure](./insulin_3d_structure.jpg)
 
-*Figure: Cartoon representation of the Human Insulin hexamer (PDB ID: 4EYD).*
-
+*Figure: Cartoon representation of human insulin (PDB ID: 4EYD; X-ray, 1.47 Å), shown as the biological assembly in Mol\*.*
 ### Summary Statement
 *"Visualized the 3D structure of Human Insulin (PDB ID: 4EYD) using the RCSB PDB Mol* viewer, examining its hexameric assembly and chain organization."*
 
@@ -65,9 +64,9 @@ Human insulin is synthesized as a 110-aa preproinsulin and processed into a matu
 ### Alignment Findings
 The four BCR-ABL1 fusion variants showed substantial sequence divergence in their 5' regions, reflecting different BCR gene breakpoints (e1, e6, e8, e13). However, a conserved region was identified at the ABL1-derived 3' end of the transcripts, consistent with the shared ABL1 exon sequence retained across all fusion types.
 
-![Exploratory tree (whole transcripts; see interpretation)."](./bcr_abl1_phylogenetic_tree.jpg)
+![Exploratory phylogenetic tree of four BCR-ABL1 fusion variants](./bcr_abl1_phylogenetic_tree.jpg)
 
-*Figure: Phylogenetic tree of four BCR-ABL1 fusion variants, generated using Clustal Omega. AM491362.1 (e6a2) and HQ622706.1 (e8a2) cluster closely (short branch lengths), while AM886138.1 (e13a3) and AM491361.1 (e1a3) show greater divergence (longer branch lengths).*
+*Figure: Exploratory tree of four BCR-ABL1 fusion transcripts (whole transcripts; see interpretation), generated using Clustal Omega. Branch lengths mainly reflect differences in sequence length and alignment, not clinical relatedness.*
 
 ### Interpretation
 This analysis is exploratory. The 5' regions of the four transcripts derive from different BCR exons and are not homologous, so the whole-transcript tree mainly reflects differences in sequence length and alignment gaps. No clinical conclusion is drawn. A conserved ABL1-derived 3' region was observed across all variants. A more rigorous analysis would align only this conserved ABL1 region.
