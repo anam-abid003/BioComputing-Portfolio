@@ -5,7 +5,7 @@
 
 ## 📄 Related Publication
 
-**Preprint:** *AI/ML Applications in Blood Cancer (Leukemia) Diagnosis*
+**Preprint(not peer-reviewed):** *AI/ML Applications in Blood Cancer (Leukemia) Diagnosis*
  Zenodo — DOI: [10.5281/zenodo.22299904](https://doi.org/10.5281/zenodo.22299904)
 
 ---
@@ -25,23 +25,21 @@ A simple Python tool that analyzes a DNA sequence and reports its base compositi
 ## 🧪 Project 2: Physicochemical Analysis of Human Insulin
 
 **Tool used:** ExPASy ProtParam
-**Source:** NCBI Protein Database
+**Source:** UniProtKB P01308 (INS_HUMAN, Homo sapiens; RefSeq NP_000198.1)
 
 ### Key Results
 
-| Parameter | Value |
-|---|---|
-| Number of amino acids | 200 |
-| Molecular weight | 21,537.28 Da (~21.5 kDa) |
-| Theoretical pI | 5.93 |
-| Instability index | 77.16 — classified as unstable |
-| GRAVY (hydropathicity) | -0.335 (hydrophilic) |
+| Sequence | Length (aa) | MW (Da) | Theoretical pI | Instability index | GRAVY |
+|---|---|---|---|---|---|
+| Preproinsulin (1–110) | 110 | 11,980.79 | 5.22 | 40.33 | 0.193 |
+| B chain (25–54) | 30 | 3,429.92 | 6.90 | 9.85 | 0.220 |
+| A chain (90–110) | 21 | 2,383.70 | 4.05 | 22.54 | 0.214 |
 
 ### Interpretation
-Human Insulin is a medium-sized, hydrophilic protein with a slightly acidic isoelectric point, and was classified as structurally unstable under standard in vitro conditions.
+Human insulin is synthesized as a 110-aa preproinsulin and processed into a mature hormone made of a 21-aa A chain and a 30-aa B chain linked by disulfide bonds (UniProt P01308). The full-length precursor has a pI of 5.22 and a slightly positive GRAVY value, which is partly influenced by its hydrophobic signal peptide. Its instability index (40.33) lies right at the ProtParam threshold of 40, so it is borderline. The individual A and B chains have low instability indices (22.54 and 9.85). Because insulin is a small, disulfide-stabilised peptide hormone, these in-silico values are only a rough guide and do not predict its in vivo stability.
 
 ### Summary Statement
-*"Analyzed the physicochemical properties of Human Insulin using ExPASy ProtParam. The protein (200 aa, ~21.5 kDa) was found to be hydrophilic (GRAVY: -0.335) with an instability index of 77.16, classifying it as structurally unstable under standard conditions."*
+*"Analyzed the physicochemical properties of human preproinsulin (UniProt P01308, 110 aa, 11.98 kDa) and its mature A and B chains using ExPASy ProtParam, and interpreted the results in the context of insulin's processing and disulfide-bonded structure."*
 
 ---
 
