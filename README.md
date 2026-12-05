@@ -1,4 +1,4 @@
-# BioComputing Portfolio: Bioinformatics Practice Projects
+# BioComputing Portfolio: Bioinformatics Practice Projects 
 
 Independent projects documenting my transition from wet-lab biotechnology into bioinformatics: sequence analysis, protein characterization, structure visualization, and phylogenetics.
 
