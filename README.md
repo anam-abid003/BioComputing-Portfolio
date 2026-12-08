@@ -40,6 +40,7 @@ python dna-sequence-analyzer/dna_analyzer.py
 | Preproinsulin (1–110) | 110 | 11,980.79 | 5.22 | 40.33 | 0.193 |
 | B chain (25–54) | 30 | 3,429.92 | 6.90 | 9.85 | 0.220 |
 | A chain (90–110) | 21 | 2,383.70 | 4.05 | 22.54 | 0.214 |
+
 ![Instability index of human insulin sequences](./protein-analysis/instability_index.png)
 
 *Figure: Instability index of preproinsulin and the mature A and B chains (dashed line = ProtParam threshold of 40).*
