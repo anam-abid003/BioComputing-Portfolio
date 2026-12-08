@@ -96,6 +96,13 @@ This analysis is exploratory. The 5' regions of the four transcripts derive from
 **Tools:** Python (pandas, PyDESeq2, scikit-learn, seaborn, gseapy) in Google Colab
 
 Exploratory RNA-seq analysis: filtering, PCA, differential expression (PyDESeq2), volcano plot, heatmap and pathway enrichment, with a sensitivity check and a discussion of limitations. Lymphocyte-associated genes were lower and granulocyte-associated genes higher in CML-CP, suggesting that cell-type composition accounts for a large part of the signal.
+![PCA of CML-CP vs Normal PBMC samples](./cml-rnaseq-analysis/results/pca_normalized.png)
+
+*Figure: PCA of normalized counts, CML chronic-phase vs normal PBMC samples.*
+
+![Volcano plot of differentially expressed genes](./cml-rnaseq-analysis/results/volcano.png)
+
+*Figure: Volcano plot of differential expression (PyDESeq2), CML-CP vs Normal PBMC.*
 
 ### Summary Statement
 *"Performed an exploratory differential expression analysis of public CML chronic-phase vs healthy PBMC RNA-seq data (GEO GSE100026; 4 vs 3 samples) using PyDESeq2, including QC by PCA, a sensitivity analysis, enrichment analysis, and discussion of cell-composition confounding."*
